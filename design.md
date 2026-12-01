@@ -22,6 +22,21 @@ don't invent the positioning.
 - Is it on brand?
 - What serves neither the goal nor the focus? Remove it.
 
+## Direction
+
+Well tailored and minimal. The content decides the layout, and the layout
+should explain itself without labels or instructions.
+
+- **Metaphor first.** Pick the physical thing the interface behaves like
+  (a pane, a drawer, a stack, a dial) and let it drive the interaction.
+- **Everything is there, most of it is closed.** Show the whole structure at
+  once and open detail on request. Prefer real media to descriptions of it.
+- **Flat, with few exceptions.** Surfaces are plain, so the one or two crafted
+  controls stand out. That contrast is where the crispness comes from.
+- **Shapes know their neighbours.** Nested corners are concentric (inner
+  radius = outer − gap), gaps are shared, edges line up.
+- **Hover shows what the click will do.** Start the result, don't just tint.
+
 ## Brand
 
 `theme.css` after Tailwind, or `tokens.css` alone without it. Override the
